@@ -1,5 +1,5 @@
 [project]
-name = "mcp-sharepoint"
+name = "iflow-mcp_mcp-sharepoint"
 version = "0.1.6"
 description = "MCP Server to integrate with SharePoint"
 readme = "README.md"
